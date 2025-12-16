@@ -1,0 +1,8 @@
+Claim 1.
+Any two-agent coordination system is decomposable into unary and pairwise terms.
+Some three-agent coordination systems are not.
+
+
+Claim 1.
+Any two-agent coordination system is decomposable into unary and pairwise terms.
+Some three-agent coordination systems are not.
